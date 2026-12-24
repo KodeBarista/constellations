@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="generic">
+  <id>dev.kodebarista.constellations.caramel-dark</id>
+  <name>Caramel Dark</name>
+  <summary>Cosmic theme bundle</summary>
+  <description>
+    <p>A COSMIC theme bundle carrying the complete look for one mode: the theme, its builder settings, and the background it is shown with.</p>
+  </description>
+  <metadata_license>CC0-1.0</metadata_license>
+  <icon type="stock">preferences-other-symbolic</icon>
+  <custom>
+    <value key="x-cosmic-format">1</value>
+    <value key="x-cosmic-version">1.0.0</value>
+    <value key="x-cosmic-slug">caramel-dark</value>
+    <value key="x-cosmic-mode">dark</value>
+    <value key="x-cosmic-parts">Theme,Builder,Background</value>
+    <value key="x-cosmic-assets">[(id:"dev.kodebarista.constellations.caramel-dark.wallpapers",kind:Wallpaper,path:"data/cosmic/caramel-dark/wallpapers",name:"caramel-dark"),(id:"dev.kodebarista.constellations.caramel-dark.icons",kind:IconTheme,path:"data/icons/dev.kodebarista.constellations.caramel-dark.icons",name:"caramel"),(id:"dev.kodebarista.constellations.caramel-dark.fonts.adwaita-sans",kind:Font,path:"data/fonts/dev.kodebarista.constellations.caramel-dark.fonts.adwaita-sans",name:"Adwaita Sans"),(id:"dev.kodebarista.constellations.caramel-dark.fonts.jetbrains-mono",kind:Font,path:"data/fonts/dev.kodebarista.constellations.caramel-dark.fonts.jetbrains-mono",name:"JetBrains Mono")]</value>
+  </custom>
+</component>

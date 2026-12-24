@@ -1,0 +1,41 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="white-left" d="M128.133 150.656H108.177L106.847 135.136H128.133V120.152H90.3503L94.3415 165.908H128.133V150.656ZM128.133 189.99L111.104 185.441L110.04 173.4H95.1396L97.0026 197.215L128.133 205.777V189.99Z" fill-rule="evenodd" clip-rule="evenodd"/>
+    <path id="white-right" d="M128.133 165.908H146.492L144.629 185.441L128.133 189.99V205.777L158.731 197.215L162.989 150.656H128.133V165.908ZM128.133 120.152V135.136H164.319L165.649 120.152H128.133Z"/>
+    <path id="grey-shape" d="M78.909 218.086L68 95H188L177.09 218.086L127.867 232Z"/>
+    <path id="dark-shape" d="M128.133 221.297L167.778 210.327L177.09 104.9H128.133Z"/>
+
+    <mask id="body-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256">
+      <rect width="256" height="256" fill="white"/>
+      <use href="#grey-shape" fill="black"/>
+      <use href="#white-left" fill="black"/>
+      <use href="#white-right" fill="black"/>
+    </mask>
+
+    <mask id="grey-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256">
+      <rect width="256" height="256" fill="white"/>
+      <use href="#dark-shape" fill="black"/>
+      <use href="#white-left" fill="black"/>
+      <use href="#white-right" fill="black"/>
+    </mask>
+
+    <mask id="dark-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256">
+      <rect width="256" height="256" fill="white"/>
+      <use href="#white-left" fill="black"/>
+      <use href="#white-right" fill="black"/>
+    </mask>
+  </defs>
+
+  <g mask="url(#body-mask)">
+    <path d="M160 8V48C160 56.8366 167.163 64 176 64H216V232C216 240.837 208.837 248 200 248H56C47.1634 248 40 240.837 40 232V24C40 15.1634 47.1634 8 56 8H160Z" fill="#232323"/>
+    <path d="M160 8L216 64H176C167.163 64 160 56.8366 160 48V8Z" fill="#232323"/>
+  </g>
+
+  <g mask="url(#grey-mask)">
+    <use href="#grey-shape" fill="#808080" fill-opacity="0.3"/>
+  </g>
+
+  <g mask="url(#dark-mask)">
+    <use href="#dark-shape" fill="#4A4848" fill-opacity="0.9"/>
+  </g>
+</svg>

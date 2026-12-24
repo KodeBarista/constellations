@@ -1,0 +1,30 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="paint0_linear_2099_2316" x1="216" y1="8.00001" x2="40" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="1" stop-color="#222222"/>
+    </linearGradient>
+
+    <mask id="cutouts" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256">
+      <rect width="256" height="256" fill="white"/>
+
+      <rect x="76" y="136" width="104" height="12" rx="6" fill="black"/>
+
+      <rect x="86" y="160" width="32" height="8" rx="4" fill="black"/>
+      <rect x="86" y="176" width="32" height="8" rx="4" fill="black"/>
+      <rect x="86" y="192" width="32" height="8" rx="4" fill="black"/>
+
+      <circle cx="80" cy="164" r="4" fill="black"/>
+      <circle cx="80" cy="180" r="4" fill="black"/>
+      <circle cx="80" cy="196" r="4" fill="black"/>
+
+      <rect x="126" y="162" width="54" height="36" rx="4" fill="black"/>
+    </mask>
+  </defs>
+
+  <g mask="url(#cutouts)">
+    <path d="M160 8V48C160 56.8366 167.163 64 176 64H216V232C216 240.837 208.837 248 200 248H56C47.1634 248 40 240.837 40 232V24C40 15.1634 47.1634 8 56 8H160Z" fill="url(#paint0_linear_2099_2316)"/>
+    <path d="M160 8L216 64H176C167.163 64 160 56.8366 160 48V8Z" fill="#222222"/>
+  </g>
+
+  <path d="M176 162C178.209 162 180 163.791 180 166V194C180 196.209 178.209 198 176 198H130C127.791 198 126 196.209 126 194V166C126 163.791 127.791 162 130 162H176ZM170.918 169.433C169.29 167.606 166.459 167.513 164.713 169.227L156.527 177.26C156.149 177.631 155.547 177.642 155.154 177.286L150.082 172.678C149.268 171.939 148.009 171.995 147.265 172.804L136.115 184.917C134.672 186.486 134.624 188.88 136.004 190.505C137.597 192.38 140.451 192.51 142.208 190.786L150.757 182.397L156.297 187.416C157.096 188.14 158.327 188.1 159.077 187.326L170.796 175.241C172.353 173.635 172.407 171.102 170.918 169.433Z" fill-rule="evenodd" clip-rule="evenodd" fill="grey" fill-opacity="0.75"/>
+</svg>
