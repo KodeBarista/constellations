@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="generic">
+  <id>dev.kodebarista.constellations.graphite-glow-dark</id>
+  <name>Graphite Glow Dark</name>
+  <summary>Cosmic theme bundle</summary>
+  <description>
+    <p>A COSMIC theme bundle carrying the complete look for one mode: the theme, its builder settings, and the background it is shown with.</p>
+  </description>
+  <metadata_license>CC0-1.0</metadata_license>
+  <icon type="stock">preferences-other-symbolic</icon>
+  <custom>
+    <value key="x-cosmic-format">1</value>
+    <value key="x-cosmic-version">1.0.0</value>
+    <value key="x-cosmic-slug">graphite-glow</value>
+    <value key="x-cosmic-mode">dark</value>
+    <value key="x-cosmic-parts">Theme,Builder,Background</value>
+    <value key="x-cosmic-assets">[(id:"dev.kodebarista.constellations.graphite-glow-dark.wallpapers",kind:Wallpaper,path:"data/cosmic/graphite-glow/wallpapers",name:"graphite-glow"),(id:"dev.kodebarista.constellations.graphite-glow-dark.icons",kind:IconTheme,path:"data/icons/dev.kodebarista.constellations.graphite-glow-dark.icons",name:"graphite-glow"),(id:"dev.kodebarista.constellations.graphite-glow-dark.fonts.adwaita-sans",kind:Font,path:"data/fonts/dev.kodebarista.constellations.graphite-glow-dark.fonts.adwaita-sans",name:"Adwaita Sans"),(id:"dev.kodebarista.constellations.graphite-glow-dark.fonts.jetbrains-mono",kind:Font,path:"data/fonts/dev.kodebarista.constellations.graphite-glow-dark.fonts.jetbrains-mono",name:"JetBrains Mono")]</value>
+  </custom>
+</component>
