@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="generic">
+  <id>dev.kodebarista.constellations.monokai-light</id>
+  <name>Monokai Light</name>
+  <summary>Cosmic theme bundle</summary>
+  <description>
+    <p>A COSMIC theme bundle carrying the complete look for one mode: the theme, its builder settings, and the background it is shown with.</p>
+  </description>
+  <metadata_license>CC0-1.0</metadata_license>
+  <icon type="stock">preferences-other-symbolic</icon>
+  <custom>
+    <value key="x-cosmic-format">1</value>
+    <value key="x-cosmic-version">1.0.0</value>
+    <value key="x-cosmic-slug">monokai-light</value>
+    <value key="x-cosmic-mode">light</value>
+    <value key="x-cosmic-parts">Theme,Builder,Background</value>
+    <value key="x-cosmic-assets">[(id:"dev.kodebarista.constellations.monokai-light.wallpapers",kind:Wallpaper,path:"data/cosmic/monokai-light/wallpapers",name:"monokai-light"),(id:"dev.kodebarista.constellations.monokai-light.icons",kind:IconTheme,path:"data/icons/dev.kodebarista.constellations.monokai-light.icons",name:"monokai"),(id:"dev.kodebarista.constellations.monokai-light.fonts.adwaita-sans",kind:Font,path:"data/fonts/dev.kodebarista.constellations.monokai-light.fonts.adwaita-sans",name:"Adwaita Sans"),(id:"dev.kodebarista.constellations.monokai-light.fonts.jetbrains-mono",kind:Font,path:"data/fonts/dev.kodebarista.constellations.monokai-light.fonts.jetbrains-mono",name:"JetBrains Mono")]</value>
+  </custom>
+</component>
